@@ -1,0 +1,5 @@
+codigo_patrimonio,numero_serie,marca,modelo,categoria,data_aquisicao,valor_aquisicao,status
+pat-001,sn-len-01, lenovo ,ThinkPad T14,Notebook,15/01/2025,"R$ 6.500,00",disponivel
+pat-002,sn-del-02,Dell,Latitude 5440,Notebook,20/02/2025,"R$ 5.800,00",disponivel
+pat-003,sn-lg-03,LG,UltraWide 29,Monitor,10/03/2025,"R$ 1.300,00",disponivel
+pat-004,sn-mot-04,Motorola,Edge 40 Neo,Smartphone Corporativo,05/04/2025,"R$ 2.150,00",manutencao

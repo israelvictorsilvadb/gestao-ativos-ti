@@ -1,0 +1,4 @@
+matricula,nome_completo,email,cargo,departamento,ativo
+mat-101,Lucas Mendes,LUCAS.MENDES@EMPRESA.COM,Analista de Dados,Tecnologia da Informacao,Sim
+mat-102,Mariana Costa,mariana.costa@empresa.com ,Coordenadora de RH,Recursos Humanos,Sim
+mat-103,Rafael Oliveira,Rafael.Oliveira@Empresa.com,Analista Financeiro,Financeiro,Não

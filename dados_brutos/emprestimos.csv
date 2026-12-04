@@ -1,0 +1,3 @@
+codigo_patrimonio,matricula,data_emprestimo,data_prevista_devolucao,data_devolucao_real,observacoes
+pat-001,mat-101,01/05/2025,01/05/2026,,Notebook principal de trabalho
+pat-003,mat-102,10/05/2025,10/06/2025,05/06/2025,Devolvido no prazo
